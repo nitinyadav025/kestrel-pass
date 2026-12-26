@@ -1,0 +1,26 @@
+{
+  "name": "kestrel-pass",
+  "version": "1.0.0",
+  "description": "Kestrel Pass — a free-drive browser game through Pacific Northwest forests, farms, mountain roads and a waterfront.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/standalone.mjs",
+    "preview": "vite preview",
+    "test": "node --import tsx --test --test-isolation=none tests/*.test.ts",
+    "playtest": "node tests/playtest.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/three": "0.170.0",
+    "playwright": "1.66.0",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vite": "6.4.3"
+  }
+}

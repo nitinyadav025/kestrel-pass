@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#101a18">
+    <meta name="description" content="Explore Kestrel Pass on foot or behind the wheel. A free drive through the forests, sawmill, farms, and mountain roads of the Pacific Northwest.">
+    <title>Kestrel Pass · Free Drive</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%23152322' width='64' height='64' rx='14'/%3E%3Cpath fill='%23ff7444' d='M5 17H61L47 25H11ZM11 28H50L37 36H17ZM17 39H40L27 47H23Z'/%3E%3C/svg%3E">
+    <style>body{margin:0;background:#101a18;color:#f7f8ed} [hidden]{display:none!important}</style>
+  </head>
+  <body>
+    <svg class="symbols" aria-hidden="true" width="0" height="0">
+      <defs>
+        <symbol id="wing" viewBox="0 0 96 48">
+          <path fill="currentColor" d="M0 1H94L71 13H9ZM9 17H77L56 29H18ZM18 33H60L40 45H27Z"/>
+        </symbol>
+      </defs>
+    </svg>
+    <canvas id="world" aria-label="Kestrel Pass driving world" tabindex="0"></canvas>
+    <main id="interface" hidden></main>
+    <section id="loading" aria-labelledby="title" role="status">
+      <div class="load-inner">
+        <h1 id="title" class="wordmark"><svg viewBox="0 0 96 48" aria-hidden="true"><use href="#wing"/></svg>Kestrel <span>Pass</span></h1>
+        <div class="progress"><div id="progress-line"></div></div>
+        <div class="load-readout"><span id="stage">Reading graphics capabilities</span><output id="percent">0%</output></div>
+        <button id="retry" type="button" hidden>Try again</button>
+      </div>
+      <noscript>Turn on JavaScript to run Kestrel Pass.</noscript>
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+playtest-output/
+.impeccable/review/
+.impeccable/hook.cache.json
+.commandcode/
+checkpoints/
+*.log
